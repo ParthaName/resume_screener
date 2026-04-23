@@ -1,0 +1,10 @@
+streamlit
+crewai
+crewai-tools
+langchain
+langchain-groq
+langchain-community
+langchain-core
+groq
+pdfplumber
+python-dotenv
